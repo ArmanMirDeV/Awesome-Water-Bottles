@@ -15,7 +15,7 @@ const getCartFromLocalStorage = () => {
     return [];
 }
 
-const saveCartToLocalStorage = cart =>{
+const saveCartToLocalStorage = cart => {
     const cartStringified = JSON.stringify(cart);
     localStorage.setItem('cart', cartStringified);
 }
@@ -29,4 +29,7 @@ const addItemToCartLocalStorage = id => {
 }
 
 
-export {getCartFromLocalStorage, addItemToCartLocalStorage};
+export {
+    getCartFromLocalStorage as getStoredCart,
+    addItemToCartLocalStorage as addIdToStoredCart
+};
